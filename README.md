@@ -22,6 +22,8 @@
 | [Pro 接收端 v1.1](https://raw.githubusercontent.com/Scenvir/Redstone-Schematics/main/schematics/26.4/teleport-anchor/v1.1/%E4%BC%A0%E9%80%81%E9%94%9A%E7%82%B9v1.1-pro.litematic) | 16 × 7 × 16 | 1062 | 断电 |
 | [发射端 v1.1](https://raw.githubusercontent.com/Scenvir/Redstone-Schematics/main/schematics/26.4/teleport-anchor/v1.1/%E4%BC%A0%E9%80%81%E9%94%9A%E7%82%B9%E5%8F%91%E5%B0%84%E7%AB%AFv1.1.litematic) | 7 × 5 × 11 | 189 | 通电 |
 
+**填充物种类不限，但接收端两侧必须使用不同种类的物品。** 装填表以红石粉和红石火把为例。替换时保持每侧用料一致，按表保留数量和槽位。此规则只适用于容器里的循环物品。
+
 投影需要正确的区块位置、容器库存、盔甲架、下界出口和玩家本人存珠。先在存档副本里完成一次往返。详见[从放置到验收](SETUP.md)。
 
 ### 历史版本
