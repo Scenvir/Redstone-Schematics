@@ -1,2 +1,4 @@
 *.litematic binary
 *.md text eol=lf
+*.zip binary
+*.csv text eol=lf
